@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <!-- 日期导航栏 -->
+        <div class="date-nav">
+            <button class="date-nav-btn" id="prevDayBtn" title="前一天">‹</button>
+            <span class="date-text" id="dateText">2026年5月24日 周日</span>
+            <input type="date" id="datePicker" class="date-picker-hidden">
+            <button class="date-nav-btn" id="nextDayBtn" title="后一天">›</button>
+            <button class="today-btn" id="todayBtn">今日</button>
+        </div>
+
+        <!-- 输入区域 -->
+        <div class="input-area">
+            <input type="text" id="todoInput" placeholder="添加新的待办事项..." autofocus>
+            <button id="addBtn">添加</button>
+        </div>
+        <div class="input-due-row">
+            <input type="date" id="dueDateInput">
+            <span class="due-label">截止日期（可选）</span>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <div id="emptyState" class="empty-state">
+            <span class="empty-icon">☑️</span>
+            <p id="emptyText">还没有待办事项<br>在上面输入并添加吧</p>
+        </div>
+
+        <div id="footer" class="footer">
+            <span id="todoCount">共 0 项，0 项未完成</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
